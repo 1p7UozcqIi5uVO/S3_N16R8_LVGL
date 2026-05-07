@@ -1,0 +1,1 @@
+GEN_CSRCS += _22_alpha_150x150.c _2812_alpha_150x150.c _2812b_alpha_150x150.c _set_alpha_150x150.c _pwm_alpha_150x150.c _g_alpha_150x150.c
